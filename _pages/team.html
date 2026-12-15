@@ -1,0 +1,7 @@
+---
+layout: researcher
+title: "Team"
+subtitle: "Connecting research teams in France and the Republic of Korea."
+permalink: /team/
+---
+<section class="section"><div class="wrap"><p class="eyebrow">Research consortium</p><h2>France.</h2><div class="grid three">{% for person in site.data.team %}{% if person.country == 'France' %}{% include person-card.html %}{% endif %}{% endfor %}</div><h2 class="spaced">Republic of Korea.</h2><div class="grid three">{% for person in site.data.team %}{% if person.country == 'Republic of Korea' %}{% include person-card.html %}{% endif %}{% endfor %}</div></div></section><section class="section tint"><div class="wrap"><p class="eyebrow">Institutions</p><h2>Participating organisations.</h2><div class="grid three">{% for partner in site.data.project.partners %}<article class="objective"><p class="meta">{{ partner.country }}</p><h3>{{ partner.name }}</h3><a class="text-link" href="{{ partner.url }}">Institution website ↗</a></article>{% endfor %}</div></div></section>

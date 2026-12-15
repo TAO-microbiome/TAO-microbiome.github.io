@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }} · {{ site.title | escape }}</title>
+<meta name="description" content="{{ site.description | escape }}">
+<link rel="stylesheet" href="{{ '/assets/css/researcher.css' | relative_url }}">
+<link rel="icon" type="image/svg+xml" href="{{ '/assets/images/mark.svg' | relative_url }}">
+<script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/images/mark.svg' | relative_url }}" alt="" width="40" height="40"><span>TAO<span class="brand-sub">FRANCE × KOREA</span></span></a>
+<nav aria-label="Main navigation">{% for item in site.data.navigation.main %}
+<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>{% endfor %}</nav>
+</div></header>
+<main id="main">
+{% if page.url != '/' %}<section class="page-hero"><div class="wrap"><p class="eyebrow">TAO / {{ page.title | escape }}</p><h1>{{ page.title | escape }}</h1><p>{{ page.subtitle | escape }}</p></div></section>{% endif %}
+{{ content }}
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-grid"><div><a class="footer-brand" href="{{ '/' | relative_url }}">TAO</a><p>{{ site.data.project.tagline | escape }}</p><p>France–Korea joint research project</p></div><div><h2>Explore</h2>{% for item in site.data.navigation.main %}<a class="footer-link" href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>{% endfor %}</div><div><h2>Funding</h2>{% for f in site.data.project.funders %}<a class="footer-link" href="{{ f.url }}">{{ f.name }} — {{ f.full }}</a>{% endfor %}<a class="footer-link" href="{{ '/' | relative_url }}#contact">Project contacts</a></div></div><div class="footer-bottom">© TAO Project · ANR–NRF bilateral research collaboration</div></div></footer>
+</body></html>
