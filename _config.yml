@@ -1,0 +1,9 @@
+title: TAO
+name: TAO Project
+description: "AI-Powered Personalized Diet-Microbiome Management: A digital twin platform"
+url: ""
+baseurl: ""
+lang: en
+markdown: kramdown
+include: [ _pages ]
+exclude: [ Gemfile, Gemfile.lock, README.md, LICENSE, vendor ]
