@@ -4,6 +4,7 @@
   institution: Inria
   role: Researcher
   expertise: Privacy and trustworthy AI
+  coordinator: true
   
 - name: Hyewon Seo
   initials: HS
@@ -39,6 +40,7 @@
   institution: Seoul National University
   role: Scientific co-coordinator
   expertise: Human nutritional microbiome
+  coordinator: true
 
   
 - name: Hobin Sung
