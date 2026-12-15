@@ -1,0 +1,17 @@
+- category: Datasets
+  title: Integrative Human Microbiome Project (HMP2)
+  description: Reference resource for longitudinal multi-omics microbiome research.
+    External dataset; access conditions apply.
+  url: https://www.ihmpdcc.org/
+  label: External resource
+  kind: external
+- category: Software
+  title: Project software and source code
+  description: Project-developed code and documentation will be listed here once approved
+    for public release.
+  kind: planned
+- category: Demonstrators
+  title: Gut digital twin prototype
+  description: Research demonstrators will be shared when available and approved for
+    release.
+  kind: planned

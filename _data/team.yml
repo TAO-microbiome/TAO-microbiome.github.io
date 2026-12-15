@@ -1,0 +1,43 @@
+- name: Catuscia Palamidessi
+  initials: CP
+  country: France
+  institution: Inria
+  role: Scientific co-coordinator
+  expertise: Privacy and trustworthy AI
+  url: https://www.lix.polytechnique.fr/~catuscia/
+  email: catuscia@lix.polytechnique.fr
+  coordinator: true
+- name: Michael Perrot
+  initials: MP
+  country: France
+  institution: Inria
+  role: Researcher
+  expertise: Ethical AI and fairness
+- name: Kangsoo Jung
+  initials: KJ
+  country: France
+  institution: University of Strasbourg · ICube
+  role: Researcher
+  expertise: Trustworthy AI and digital health
+  url: https://kangsoo-jung.github.io/
+- name: Hyun Ju You
+  initials: HY
+  country: Republic of Korea
+  institution: Seoul National University
+  role: Scientific co-coordinator
+  expertise: Human nutritional microbiome
+  url: https://snu.elsevierpure.com/en/persons/hyun-ju-you/
+  email: dhlover1@snu.ac.kr
+  coordinator: true
+- name: Jaewon Song
+  initials: JS
+  country: Republic of Korea
+  institution: Seoul National University
+  role: PhD student
+  expertise: ''
+- name: Hobin Sung
+  initials: HS
+  country: Republic of Korea
+  institution: Seoul National University
+  role: PhD student
+  expertise: ''

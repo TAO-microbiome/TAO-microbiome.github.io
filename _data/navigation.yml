@@ -1,0 +1,13 @@
+main:
+- title: Home
+  url: /
+- title: Research
+  url: /research/
+- title: Team
+  url: /team/
+- title: Publications
+  url: /publications/
+- title: Resources
+  url: /resources/
+- title: News & Event
+  url: /news/

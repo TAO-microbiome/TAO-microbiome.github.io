@@ -1,0 +1,12 @@
+- number: '01'
+  title: Understand the microbiome
+  description: Model microbial communities and metabolic interactions to understand
+    how nutrients shape microbial functions.
+- number: '02'
+  title: Predict dietary responses
+  description: Develop biologically informed AI and a digital twin to explore individual
+    responses to dietary interventions.
+- number: '03'
+  title: Build trustworthy AI
+  description: Integrate privacy protection, fairness and explainability into collaborative
+    learning and personalized nutrition.

@@ -1,0 +1,29 @@
+- id: WP0
+  title: Management
+  lead: Catuscia Palamidessi and Hyun Ju You
+  description: Coordinate the scientific programme, research exchanges, dissemination
+    and project reporting.
+- id: WP1
+  title: Development of Predictive Models for Metabolic Pathways and Target Metabolite
+    Production Based on the Microbiome Structure
+  lead: Hyun Ju You
+  description: Integrate microbiome and metabolome data, characterize keystone bacterial
+    consortia and develop graph-based models of microbial interactions, nutrient-dependent
+    growth and metabolite production.
+- id: WP2
+  title: Development of a Digital Twin Platform
+  lead: Catuscia Palamidessi
+  description: Integrate individual dietary, microbiome, metabolic and clinical data
+    into a computational framework for what-if dietary simulations, federated learning
+    and model validation.
+- id: WP3
+  title: Integration of Ethical AI
+  lead: Michael Perrot
+  description: Develop explainability, fairness-aware learning and differential privacy
+    methods while evaluating trade-offs with predictive performance.
+- id: WP4
+  title: Intervention study for predicting diet–microbiome responses and validation
+    of an evolving and adaptive digital twin platform for cancer survivors
+  lead: Kangsoo Jung
+  description: Plan longitudinal dietary intervention and adaptive model validation
+    for cancer survivors, subject to ethics approval and study feasibility.
