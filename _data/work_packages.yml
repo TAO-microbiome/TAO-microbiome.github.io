@@ -1,29 +1,45 @@
-- id: WP0
-  title: Management
-  lead: Catuscia Palamidessi and Hyun Ju You
-  description: Coordinate the scientific programme, research exchanges, dissemination
-    and project reporting.
+
 - id: WP1
-  title: Development of Predictive Models for Metabolic Pathways and Target Metabolite
-    Production Based on the Microbiome Structure
-  lead: Hyun Ju You
-  description: Integrate microbiome and metabolome data, characterize keystone bacterial
-    consortia and develop graph-based models of microbial interactions, nutrient-dependent
-    growth and metabolite production.
+  title: "Construction and Functional Validation of Keystone Bacterial Consortia for Diet-Responsive Metabolite Production"
+  lead: "Hyun Ju You"
+  description: >
+    Integrate large-scale metagenomic, metabolomic, dietary, and clinical
+    datasets to identify keystone bacteria and core microbial metabolic
+    modules. Experimentally validate their functional roles through
+    monoculture, co-culture, and ex vivo experiments under diverse nutrient
+    conditions, focusing on short-chain fatty acids, amino acid-derived
+    metabolites, and bile acids.
+
 - id: WP2
-  title: Development of a Digital Twin Platform
-  lead: Catuscia Palamidessi
-  description: Integrate individual dietary, microbiome, metabolic and clinical data
-    into a computational framework for what-if dietary simulations, federated learning
-    and model validation.
+  title: "Heterogeneous Graph Modeling of Diet–Microbiome–Metabolite Interactions for Personalized Nutrition"
+  lead: "Rabih Amhaz and Kangsoo Jung"
+  description: >
+    Develop graph neural network models to characterize cohort-level and
+    personalized microbial interaction networks. Construct a heterogeneous
+    graph integrating microbes, nutrients, metabolites, and metabolic
+    pathways to predict nutrient-dependent microbial growth and metabolite
+    production. Combine mechanistic simulations, experimental data,
+    self-supervised learning, and missing-data imputation to improve
+    predictive performance and biological interpretability.
+
 - id: WP3
-  title: Integration of Ethical AI
-  lead: Michael Perrot
-  description: Develop explainability, fairness-aware learning and differential privacy
-    methods while evaluating trade-offs with predictive performance.
+  title: "Development of a Gut Digital Twin Prototype"
+  lead: "Hyewon Seo"
+  description: >
+    Develop an adaptive gut digital twin that captures the longitudinal
+    evolution of individual microbiomes and their responses to dietary
+    interventions. Integrate temporal graph learning and knowledge graph
+    embeddings to enable scenario-based what-if simulations and support
+    personalized dietary intervention planning.
+
 - id: WP4
-  title: Intervention study for predicting diet–microbiome responses and validation
-    of an evolving and adaptive digital twin platform for cancer survivors
-  lead: Kangsoo Jung
-  description: Plan longitudinal dietary intervention and adaptive model validation
-    for cancer survivors, subject to ethics approval and study feasibility.
+  title: "Integration of Trustworthy AI"
+  lead: "Kangsoo Jung and Catuscia Palamidessi"
+  description: >
+    Develop explainable, fairness-aware, and privacy-preserving AI methods
+    tailored to heterogeneous biological graphs and evolving digital twins.
+    Investigate graph-based and temporal explanations, cohort-level fairness,
+    and structural and metric differential privacy. Establish a unified
+    multi-objective optimization framework to balance privacy, fairness,
+    explainability, and predictive performance throughout the digital
+    twin's lifecycle.
